@@ -1,12 +1,12 @@
 [  
-  { "id": 1, "name": "우유", "category": "유제품", "place": "냉장", "days": 7, "img_src": "https://raw.githubusercontent.com/Hyounseo/final_2516120/main/images/milk.png" },
-  { "id": 2, "name": "치즈", "category": "유제품", "place": "냉장", "days": 30, "img_src": "https://raw.githubusercontent.com/Hyounseo/final_2516120/main/images/cheese.png" },
-  { "id": 3, "name": "당근", "category": "채소", "place": "냉장", "days": 14, "img_src": "https://raw.githubusercontent.com/Hyounseo/final_2516120/main/images/carrot.png" },
-  { "id": 4, "name": "딸기", "category": "과일", "place": "냉장", "days": 5, "img_src": "https://raw.githubusercontent.com/Hyounseo/final_2516120/main/images/strawberry.png" },
-  { "id": 5, "name": "닭가슴살", "category": "육류", "place": "냉동", "days": 90, "img_src": "https://raw.githubusercontent.com/Hyounseo/final_2516120/main/images/chicken.png" },
-  { "id": 6, "name": "돼지고기", "category": "육류", "place": "냉동", "days": 60, "img_src": "https://raw.githubusercontent.com/Hyounseo/final_2516120/main/images/pork.png" },
-  { "id": 7, "name": "아이스크림", "category": "가공식품", "place": "냉동", "days": 365, "img_src": "https://raw.githubusercontent.com/Hyounseo/final_2516120/main/images/icecream.png" },
-  { "id": 8, "name": "식빵", "category": "가공식품", "place": "실온", "days": 4, "img_src": "https://raw.githubusercontent.com/Hyounseo/final_2516120/main/images/bread.png" },
-  { "id": 9, "name": "바나나", "category": "과일", "place": "실온", "days": 5, "img_src": "https://raw.githubusercontent.com/Hyounseo/final_2516120/main/images/banana.png" },
-  { "id": 10, "name": "양파", "category": "채소", "place": "실온", "days": 30, "img_src": "https://raw.githubusercontent.com/Hyounseo/final_2516120/main/images/onion.png" }
+  { "id": 1, "name": "우유", "category": "유제품", "place": "냉장", "days": 7, "img_src": "https://raw.githubusercontent.com/Hyounseo/final_2516120/main/milk.png" },
+  { "id": 2, "name": "치즈", "category": "유제품", "place": "냉장", "days": 30, "img_src": "https://raw.githubusercontent.com/Hyounseo/final_2516120/main/cheese.png" },
+  { "id": 3, "name": "당근", "category": "채소", "place": "냉장", "days": 14, "img_src": "https://raw.githubusercontent.com/Hyounseo/final_2516120/main/carrot.png" },
+  { "id": 4, "name": "딸기", "category": "과일", "place": "냉장", "days": 5, "img_src": "https://raw.githubusercontent.com/Hyounseo/final_2516120/main/strawberry.png" },
+  { "id": 5, "name": "닭가슴살", "category": "육류", "place": "냉동", "days": 90, "img_src": "https://raw.githubusercontent.com/Hyounseo/final_2516120/main/chicken.png" },
+  { "id": 6, "name": "돼지고기", "category": "육류", "place": "냉동", "days": 60, "img_src": "https://raw.githubusercontent.com/Hyounseo/final_2516120/main/pork.png" },
+  { "id": 7, "name": "아이스크림", "category": "가공식품", "place": "냉동", "days": 365, "img_src": "https://raw.githubusercontent.com/Hyounseo/final_2516120/main/icecream.png" },
+  { "id": 8, "name": "식빵", "category": "가공식품", "place": "실온", "days": 4, "img_src": "https://raw.githubusercontent.com/Hyounseo/final_2516120/main/bread.png" },
+  { "id": 9, "name": "바나나", "category": "과일", "place": "실온", "days": 5, "img_src": "https://raw.githubusercontent.com/Hyounseo/final_2516120/main/banana.png" },
+  { "id": 10, "name": "양파", "category": "채소", "place": "실온", "days": 30, "img_src": "https://raw.githubusercontent.com/Hyounseo/final_2516120/main/onion.png" }
 ]
